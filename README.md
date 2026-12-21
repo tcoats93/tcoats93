@@ -1,0 +1,31 @@
+# Tyler Coats
+
+Network and systems engineer in Dallas-Fort Worth, moving into network automation. 6+ years across networking, firewalls, Microsoft 365 and endpoint management. I build AI tooling that helps me work, and I measure whether it actually does.
+
+## Projects
+
+| Repo | What it shows |
+|---|---|
+| [ai-dev-harness](https://github.com/tcoats93/ai-dev-harness) | Running a solo project with AI agents as the team: approval gates, enforced git hooks, CI, and a local GPU lane that keeps routine work off a paid subscription, with measured results |
+
+More coming: a self-hosted AI IT operations assistant, a homelab writeup, and a network config compliance tool.
+
+## Skills
+
+| Area | Where I used it | Evidence |
+|---|---|---|
+| Firewalls and networking (Fortinet, SonicWall, Cisco, VPN, VLANs) | SpectrumVoIP, Anderson & Vreeland | Work history, Fortinet FCF and FCA |
+| Microsoft 365, Exchange Online, Entra ID / AD, Conditional Access | Anderson & Vreeland, Sally Beauty | Work history |
+| Endpoint automation (Kaseya VSA X, PowerShell, CrowdStrike Falcon) | Anderson & Vreeland: silent Falcon rollout to 125 Windows endpoints with automatic console registration | Work history |
+| VMware and Windows Server | Anderson & Vreeland | Work history |
+| AI tooling (Claude Code, local LLMs with Ollama, agent workflows) | Personal projects | [ai-dev-harness](https://github.com/tcoats93/ai-dev-harness) |
+| Git, GitHub Actions, testing discipline | Personal projects | [ai-dev-harness](https://github.com/tcoats93/ai-dev-harness) |
+| Python and Ansible for network automation | Learning now | Repo coming |
+
+## Certifications
+
+CompTIA A+ · Fortinet FCF · Fortinet FCA
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/tyler-coats)
