@@ -1,6 +1,6 @@
 # Tyler Coats
 
-Network and systems engineer in Dallas-Fort Worth, moving into network automation. 6+ years across networking, firewalls, Microsoft 365 and endpoint management. I build AI tooling that helps me work, and I measure whether it actually does.
+Network and systems engineer in Dallas-Fort Worth, moving into network automation. 6+ years across networking, firewalls, VoIP, Microsoft 365 and endpoint management. I build AI tooling that helps me work, and I measure whether it actually does.
 
 ## Projects
 
@@ -15,6 +15,7 @@ More coming: a self-hosted AI IT operations assistant, a homelab writeup, and a 
 | Area | Where I used it | Evidence |
 |---|---|---|
 | Firewalls and networking (Fortinet, SonicWall, Cisco, VPN, VLANs) | SpectrumVoIP, Anderson & Vreeland | Work history, Fortinet FCF and FCA |
+| VoIP and contact center (SIP, IVR call routing, dial plans, CCaaS) | SpectrumVoIP | Work history |
 | Microsoft 365, Exchange Online, Entra ID / AD, Conditional Access | Anderson & Vreeland, Sally Beauty | Work history |
 | Endpoint automation (Kaseya VSA X, PowerShell, CrowdStrike Falcon) | Anderson & Vreeland: silent Falcon rollout to 125 Windows endpoints with automatic console registration | Work history |
 | VMware and Windows Server | Anderson & Vreeland | Work history |
